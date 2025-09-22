@@ -24,5 +24,9 @@ if (!isset($_SESSION['correo'])) {
         <a href="logout.php" class="btn btn-danger">Cerrar sesión</a>
     </div>
 </div>
+<footer class="footer">
+    ✅ Conexión exitosa a la base de datos
+</footer>
+
 </body>
 </html>
